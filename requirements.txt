@@ -1,0 +1,10 @@
+# No external dependencies are required for this project.
+# The code runs using Python's standard library (Python 3.6+).
+#
+# Libraries used:
+# - csv
+# - io
+# - timeit
+# - random
+# - string
+# - os
